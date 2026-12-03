@@ -25,8 +25,8 @@
   margin: 0;
 }
 .hero {
-  background: linear-gradient(90deg, #101923 15%, #101923ef 32%, #10192348 60%, #10192300 78%),
-              url(./assets/vehiculo-transparente.webp) right 1.5vw center / min(59vw, 880px) auto no-repeat, #101923;
+  background: linear-gradient(90deg, #101923 0%, #101923e8 27%, #10192370 52%, #10192316 78%),
+              url(./assets/portada-lavado.webp) center 53% / cover no-repeat, #101923;
 }
 .hero h1 { font-size: clamp(2.8rem, 6.1vw, 5.8rem); }
 .catalog-products { margin-top: 2rem; }
@@ -36,7 +36,7 @@
 .product-card p { margin-bottom: 0; }
 @media (max-width: 760px) {
   .hero {
-    background: #101923 url(./assets/vehiculo-transparente.webp) center bottom 12px / min(95%, 560px) auto no-repeat;
+    background: linear-gradient(180deg, #101923 0%, #101923db 29%, #10192350 58%, #10192300 85%), url(./assets/portada-lavado.webp) 82% bottom / cover no-repeat, #101923;
     min-height: auto;
   }
 }
@@ -165,5 +165,5 @@ h3 { letter-spacing: -.012em; }
 }
 
 @media (max-width: 760px) {
-  .hero-inner { padding: 2.75rem 0 clamp(170px, 64vw, 370px); }
+  .hero-inner { padding: 2.75rem 0 clamp(210px, 66vw, 350px); }
 }
